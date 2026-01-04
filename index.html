@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Weather Tool</title>
+  </head>
+  <body>
+    <header>
+      <h1>Weather Tool</h1>
+      <nav>
+        <input
+          type="search"
+          name="search"
+          id="search"
+          placeholder="Search your city..."
+        />
+        <button id="searchBtn">
+          <img src="/assets/search.svg" alt="Search" />
+        </button>
+      </nav>
+      <p id="err"></p>
+    </header>
+    <main>
+      <section class="cityinfo">
+        <div class="card">
+          <h2>Country</h2>
+          <p id="country">...</p>
+        </div>
+        <div class="card">
+          <h2>Region</h2>
+          <p id="region">...</p>
+        </div>
+        <div class="card">
+          <h2>City</h2>
+          <p id="city">...</p>
+        </div>
+        <div class="card">
+          <h2>Latitude / longitude</h2>
+          <p><span id="lat">..</span> / <span id="lon">..</span></p>
+        </div>
+        <div class="card">
+          <h2>Local Time</h2>
+          <p id="localtime">...</p>
+        </div>
+      </section>
+
+      <section class="weather">
+        <h2>Sky condition:</h2>
+        <article>
+          <div>
+            <div class="card">
+              <h3>Cloud coverage (%)</h3>
+              <p id="cloud">...</p>
+            </div>
+            <div class="card">
+              <h3>condition</h3>
+              <p id="condition">...</p>
+            </div>
+          </div>
+        </article>
+        <h2>Temperature:</h2>
+        <article>
+          <div class="card">
+            <h3>Temperature (°C)</h3>
+            <p id="temperature">...</p>
+          </div>
+          <div class="card">
+            <h3>Feels like (°C)</h3>
+            <p id="feelslike">...</p>
+          </div>
+          <div class="card">
+            <h3>Wind chill (°C)</h3>
+            <p id="windchill">...</p>
+          </div>
+        </article>
+        <h2>Wind:</h2>
+        <article>
+          <div class="card">
+            <h3>Wind speed (KM/H)</h3>
+            <p id="windSpeed">...</p>
+          </div>
+          <div class="card">
+            <h3>
+              Gusts (KM/H)
+              <a href="https://en.wikipedia.org/wiki/Wind_gust"
+                ><img src="/assets/qq.svg" alt="learn more"
+              /></a>
+            </h3>
+            <p id="gusts">...</p>
+          </div>
+          <div class="card">
+            <h3>Wind direction</h3>
+            <p id="windDirection">...</p>
+          </div>
+        </article>
+        <h2>Moisture / Precipitation:</h2>
+        <article>
+          <div class="card">
+            <h3>Humidity (%)</h3>
+            <p id="humidity">...</p>
+          </div>
+          <div class="card">
+            <h3>Precipitation (mm)</h3>
+            <p id="precipitationmm">...</p>
+          </div>
+          <div class="card">
+            <h3>
+              Dew point (°C)
+              <a href="https://en.wikipedia.org/wiki/Dew_point"
+                ><img src="/assets/qq.svg" alt="learn more"
+              /></a>
+            </h3>
+            <p id="dewpoint">...</p>
+          </div>
+        </article>
+        <h2>Visibility & pressure:</h2>
+        <article>
+          <div class="card">
+            <h3>Visibility (km)</h3>
+            <p id="visibility">...</p>
+          </div>
+          <div class="card">
+            <h3>
+              Pressure (mb)
+              <a href="https://en.wikipedia.org/wiki/Bar_(unit)"
+                ><img src="/assets/qq.svg" alt="learn more"
+              /></a>
+            </h3>
+            <p id="pressure">...</p>
+          </div>
+        </article>
+        <h2>UV</h2>
+        <article>
+          <div class="card">
+            <h3>Day or night</h3>
+            <p id="dayornight">...</p>
+          </div>
+          <div class="card">
+            <h3>
+              UV Index
+              <a href="https://en.wikipedia.org/wiki/Ultraviolet_index"
+                ><img src="/assets/qq.svg" alt="learn more"
+              /></a>
+            </h3>
+            <p id="uv">...</p>
+          </div>
+        </article>
+        <h2>Radiations / solar field:</h2>
+        <article>
+          <div class="card">
+            <h3>
+              Diffuse Radiation (W/m²)
+              <a href="https://en.wikipedia.org/wiki/Diffuse_sky_radiation"
+                ><img src="/assets/qq.svg" alt="learn more"
+              /></a>
+            </h3>
+            <p id="diffuseRadiation">...</p>
+          </div>
+          <div class="card">
+            <h3>
+              DNI (W/m²)
+              <a
+                href="https://en.wikipedia.org/wiki/Solar_irradiance#:~:text=Direct%20normal%20irradiance%20(DNI)%2C,or%20reflected%20by%20atmospheric%20components)."
+                ><img src="/assets/qq.svg" alt="learn more"
+              /></a>
+            </h3>
+            <p id="dni">...</p>
+          </div>
+          <div class="card">
+            <h3>
+              GTI (W/m²)
+              <a
+                href="https://en.wikipedia.org/wiki/Solar_irradiance#:~:text=Global%20tilted%20irradiance%20(GTI)%20is,%2C%20fixed%20or%20Sun-tracking."
+                ><img src="/assets/qq.svg" alt="learn more"
+              /></a>
+            </h3>
+            <p id="gti">...</p>
+          </div>
+          <div class="card">
+            <h3>
+              Shortwave (W/m²)
+              <a
+                href="https://en.wikipedia.org/wiki/Shortwave_radiation_(optics)#:~:text=Shortwave%20radiation%20(SW)%20is%20thermal,radiation%20emitted%20by%20Earth%27s%20surface."
+                ><img src="/assets/qq.svg" alt="learn more"
+              /></a>
+            </h3>
+            <p id="shortwave">...</p>
+          </div>
+        </article>
+        <h2>Last update</h2>
+        <article>
+          <div class="card">
+            <h3>Last Update</h3>
+            <p id="lastUpdate">...</p>
+          </div>
+        </article>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
